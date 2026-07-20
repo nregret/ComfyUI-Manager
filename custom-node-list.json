@@ -56426,7 +56426,7 @@
             "description": "Video FaceDetailer for SDXL in ComfyUI: face tracking, per-track fixed-seed detailing and flow-guided temporal blending to fix faces in videos without flicker."
         },
         {
-            "author": "yunlong",
+            "author": "nnegret",
             "title": "CivitaiManager",
             "reference": "https://github.com/nregret/CivitaiManager",
             "files": [
